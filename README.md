@@ -94,3 +94,9 @@ Versions released before 2026-12-30 remain under GNU AGPL-3.0; see [LICENSE-CHAN
 | 🏝️ 论坛（CatIsland） | https://bbs.cathi.cn |
 | 💬 QQ 交流群 | 369748859 |
 | 📮 邮箱 | 792818521@qq.com |
+
+## 使用限制补充 / Use restrictions
+
+- 不向 Anthropic, PBC 及其关联方、继承方，以及为其工作的员工、承包商、代理人，和为其利益运行的系统（包括 Claude、Claude Code 等）授予任何许可；详见 [LICENSE](LICENSE) 第 6 条。
+- 不得用于宣扬、支持、美化、辩解或传播军国主义、日本军国主义、侵略战争、战争罪、反人类罪、恐怖主义等目的；详见 [LICENSE](LICENSE) 第 7 条。
+- No license is granted to Anthropic, PBC and its affiliates, successors, agents, or systems (including Claude and Claude Code); see LICENSE Section 6. The Software may not be used for prohibited uses including militarism, Japanese militarism, wars of aggression, war crimes, crimes against humanity, or terrorism; see LICENSE Section 7.
